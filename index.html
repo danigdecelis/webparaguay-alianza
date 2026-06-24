@@ -144,6 +144,23 @@
     .prow .pp .gs { font-size: 0.78rem; color: var(--ink-dim); margin-top: 2px; }
     .prow .pp .ask { font-family: 'DM Sans', sans-serif; font-style: italic; font-weight: 400; font-size: 0.95rem; color: var(--muted); }
 
+    /* SERVICE CARDS (persuasive) */
+    .svc { padding: 24px 0; border-bottom: 1px solid var(--line-soft); }
+    .svc:last-child { border-bottom: none; }
+    .svc-head { display: flex; justify-content: space-between; align-items: baseline; gap: 18px; margin-bottom: 11px; }
+    .svc-name { font-family: 'DM Sans', sans-serif; font-weight: 600; font-size: 1.1rem; color: var(--ink); letter-spacing: -0.005em; }
+    .svc-price { font-family: 'Playfair Display', serif; font-weight: 700; font-size: 1.35rem; color: var(--gold); white-space: nowrap; line-height: 1; }
+    .svc-price .per { font-family: 'DM Sans', sans-serif; font-weight: 400; font-size: 0.72rem; color: var(--muted); letter-spacing: 0.04em; }
+    .svc-price .ask { font-family: 'DM Sans', sans-serif; font-style: italic; font-weight: 400; font-size: 0.98rem; color: var(--muted); }
+    .svc-copy { font-size: 0.97rem; color: var(--ink-dim); line-height: 1.72; max-width: 64ch; }
+    .svc.feat { background: rgba(201,168,76,0.045); border: 1px solid var(--line); border-left: 2px solid var(--gold); border-radius: 0 6px 6px 0; padding: 26px 28px; margin: 12px 0; }
+    .svc.feat .svc-copy { color: var(--ink); max-width: 66ch; }
+    .svc-tag { display: inline-block; font-family: 'DM Sans', sans-serif; font-weight: 600; font-size: 0.62rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold); margin-bottom: 12px; }
+    @media (max-width: 680px) {
+      .svc.feat { padding: 22px 20px; }
+      .svc-head { flex-wrap: wrap; gap: 4px 14px; }
+    }
+
     /* STEPS */
     .steps { display: grid; gap: 30px; counter-reset: step; margin-top: 40px; }
     .step { padding-left: 34px; position: relative; }
@@ -300,55 +317,73 @@
       <!-- Banda 1: competitivo -->
       <div class="pcat">
         <div class="pcat-head"><span class="pn">01</span><h4>Precio competitivo · alto volumen</h4></div>
-        <div class="prow">
-          <div class="pl"><span class="pt">Copy de landing</span><span class="pd">Una landing de captación, estructura y textos.</span></div>
-          <div class="pp"><div class="usd">$150</div></div>
+
+        <div class="svc feat">
+          <span class="svc-tag">Copy de conversión</span>
+          <div class="svc-head"><span class="svc-name">Copy de landing</span><span class="svc-price">$150</span></div>
+          <p class="svc-copy">Una landing bonita que no convierte es un folleto caro. Lo que hace clic no es el diseño, son las palabras: el problema que nombras primero, el orden en que lo cuentas y la acción que pides. Escribimos cada línea para mover al visitante hacia un solo paso, sin relleno y sin rodeos. La estructura empuja sola, aunque nadie note por qué.</p>
         </div>
-        <div class="prow">
-          <div class="pl"><span class="pt">Copy de web completa</span><span class="pd">Hasta 5 secciones: inicio, nosotros, servicios, beneficios, contacto.</span></div>
-          <div class="pp"><div class="usd">$300</div></div>
+
+        <div class="svc feat">
+          <span class="svc-tag">Lo que más se pide</span>
+          <div class="svc-head"><span class="svc-name">Copy de web completa</span><span class="svc-price">$300</span></div>
+          <p class="svc-copy">Tu web es el único vendedor que trabaja para ti las 24 horas, y en la mayoría de los negocios es el peor que tienen. Casi todas describen: somos una empresa con años de experiencia. A nadie le importa. La gente entra con un problema y se queda solo si en los primeros segundos siente que lo entiendes mejor que ella. Reescribimos tu web entera, sección por sección, para que el visitante se reconozca, confíe y dé el paso. Mismo negocio, mismas fotos, mismas visitas. La diferencia es que la web deja de explicar y empieza a vender.</p>
         </div>
-        <div class="prow">
-          <div class="pl"><span class="pt">Página de venta</span><span class="pd">Carta de ventas larga, escrita para convertir.</span></div>
-          <div class="pp"><div class="usd">$400</div></div>
+
+        <div class="svc">
+          <div class="svc-head"><span class="svc-name">Página de venta</span><span class="svc-price">$400</span></div>
+          <p class="svc-copy">Cuando una sola página tiene que hacer toda la venta, cada palabra pesa. La página de venta es la pieza más difícil de escribir y la que más dinero mueve: agarra a alguien que duda y lo lleva, argumento a argumento, hasta el sí. Anticipa la objeción antes de que aparezca y construye el deseo antes de nombrar el precio. No es un texto, es una conversación de ventas ordenada para que termine en compra.</p>
         </div>
-        <div class="prow">
-          <div class="pl"><span class="pt">Secuencia de email</span><span class="pd">5 correos: bienvenida, nutrición o lanzamiento.</span></div>
-          <div class="pp"><div class="usd">$180</div></div>
+
+        <div class="svc">
+          <div class="svc-head"><span class="svc-name">Secuencia de email</span><span class="svc-price">$180</span></div>
+          <p class="svc-copy">El que se apunta hoy y no compra hoy no está perdido, está esperando una razón. La secuencia de email es esa razón, repartida en los días correctos: presenta, genera confianza, rompe la duda y pide la venta cuando el lead ya está listo, no antes. Se escribe una vez y trabaja en automático con cada contacto nuevo. La mayor parte del dinero de un negocio digital está en el seguimiento, y casi nadie lo hace bien. Cinco correos pensados para cerrar.</p>
         </div>
       </div>
 
       <!-- Banda 2: premium -->
       <div class="pcat">
         <div class="pcat-head"><span class="pn">02</span><h4>Proyectos premium · precio cerrado</h4></div>
-        <div class="prow">
-          <div class="pl"><span class="pt">VSL corta</span><span class="pd">Video de ventas entregado, guión más edición. 2 a 5 minutos.</span></div>
-          <div class="pp"><div class="usd">$500</div></div>
+
+        <div class="svc">
+          <div class="svc-head"><span class="svc-name">VSL corta</span><span class="svc-price">$500</span></div>
+          <p class="svc-copy">En internet tienes pocos segundos antes de que cierren la pestaña. Un video de ventas bien guionizado los retiene y lleva al espectador del problema a la solución sin que sienta que le están vendiendo. Te lo entregamos listo: guión que engancha desde el primer segundo y edición que sostiene la tensión hasta el llamado a la acción. Dos a cinco minutos, directo, pensado para que se vea entero.</p>
         </div>
-        <div class="prow">
-          <div class="pl"><span class="pt">VSL larga</span><span class="pd">Video de ventas entregado, guión más edición. 8 a 15 minutos.</span></div>
-          <div class="pp"><div class="usd">$650</div></div>
+
+        <div class="svc">
+          <div class="svc-head"><span class="svc-name">VSL larga</span><span class="svc-price">$650</span></div>
+          <p class="svc-copy">Cuando el ticket es alto o la decisión es de empresa, un gancho no alcanza: hay que construir el caso completo. El video largo desarrolla el problema, demuestra autoridad y desarma cada objeción con calma, hasta que decir que sí es lo lógico. Guión y edición entregados, estructurados para sostener la atención de principio a fin. Es el comercial que da la misma presentación perfecta a cada prospecto, sin cansarse nunca.</p>
         </div>
-        <div class="prow">
-          <div class="pl"><span class="pt">Funnel completo</span><span class="pd">Estrategia, landing, secuencia de email, guión y copy de anuncios. El sistema de captación completo, conectado.</span></div>
-          <div class="pp"><div class="usd">$2.000</div></div>
+
+        <div class="svc">
+          <div class="svc-head"><span class="svc-name">Funnel completo</span><span class="svc-price">$2.000</span></div>
+          <p class="svc-copy">Una landing por un lado, unos emails por otro y unos anuncios sueltos no son un sistema: son piezas que no se hablan. El funnel completo las conecta en una sola máquina de captar y convertir. El anuncio promete, la landing recoge, los emails calientan y el video cierra. Diseñamos la estrategia y escribimos cada pieza para que trabajen juntas hacia un objetivo medible. Dejas de improvisar y pasas a tener un proceso que sabes que funciona, porque está pensado entero.</p>
+        </div>
+
+        <div class="svc feat">
+          <span class="svc-tag">Nuevo · para los desarrollos de software de WebParaguay</span>
+          <div class="svc-head"><span class="svc-name">Embudo para vender software</span><span class="svc-price">$2.000</span></div>
+          <p class="svc-copy">El mejor software del mercado pierde contra uno peor que se explica mejor. Lo construyes con meses de trabajo, funciona, resuelve un problema real, y aun así la gente entra, no entiende qué gana y se va. El problema casi nunca es el producto. Es que se vende contando funciones cuando el cliente solo quiere saber una cosa: qué va a cambiar en su día a día. El embudo para vender software traduce lo técnico en resultado. Convierte tiene integración con esto y panel de aquello en recuperas tres horas al día y dejas de perder clientes por errores manuales. Montamos el sistema entero: la página que hace entender el valor en diez segundos, la secuencia que acompaña la prueba gratuita hasta que se vuelve cliente que paga, y el copy de anuncios que atrae al usuario correcto, no al curioso. Tú construyes el software. Nosotros construimos la razón por la que lo compran.</p>
         </div>
       </div>
 
       <!-- Banda 3: consultar -->
       <div class="pcat">
         <div class="pcat-head"><span class="pn">03</span><h4>Según cliente y volumen</h4></div>
-        <div class="prow">
-          <div class="pl"><span class="pt">Plan de contenidos para redes</span><span class="pd">Posts, guiones e imágenes. Precio según el volumen mensual.</span></div>
-          <div class="pp"><div class="ask">Consultar</div></div>
+
+        <div class="svc">
+          <div class="svc-head"><span class="svc-name">Plan de contenidos para redes</span><span class="svc-price"><span class="ask">Consultar</span></span></div>
+          <p class="svc-copy">Publicar por publicar no construye nada. El contenido que sirve hace una de dos cosas: te recuerda a quien todavía no te compra, o demuestra que sabes a quien todavía duda. Escribimos posts y guiones con intención, no para llenar el calendario, sino para que cada pieza acerque al seguidor a ser cliente. Volumen y precio según lo que necesite el negocio.</p>
         </div>
-        <div class="prow">
-          <div class="pl"><span class="pt">Email recurrente y newsletter</span><span class="pd">Gestión mensual de email y newsletter.</span></div>
-          <div class="pp"><div class="ask">Consultar</div></div>
+
+        <div class="svc">
+          <div class="svc-head"><span class="svc-name">Email recurrente y newsletter</span><span class="svc-price"><span class="ask">Consultar</span></span></div>
+          <p class="svc-copy">Una lista de correos que no recibe nada es dinero dormido. El email recurrente mantiene tu negocio presente en la cabeza del cliente, sin depender del algoritmo de nadie ni pagar por cada impacto. Newsletter y campañas mensuales que aportan antes de pedir, para que cuando vendas, te abran con ganas. Lo ajustamos al ritmo y al volumen de cada caso.</p>
         </div>
-        <div class="prow">
-          <div class="pl"><span class="pt">Proyectos a medida</span><span class="pd">Cualquier activo o combinación fuera de esta lista.</span></div>
-          <div class="pp"><div class="ask">Consultar</div></div>
+
+        <div class="svc">
+          <div class="svc-head"><span class="svc-name">Proyectos a medida</span><span class="svc-price"><span class="ask">Consultar</span></span></div>
+          <p class="svc-copy">Si lo que necesitas no entra en ninguna casilla de esta lista, se diseña a medida. Un lanzamiento, un reposicionamiento, una campaña concreta, un activo que se te resiste. Cuéntanos el objetivo y armamos la pieza o el sistema que lo consigue. Precio según el alcance.</p>
         </div>
       </div>
     </section>
